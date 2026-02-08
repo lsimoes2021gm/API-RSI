@@ -37,8 +37,8 @@ def health():
 def get_rsi():
     """Endpoint para calcular RSI"""
     ticker = request.args.get('ticker', 'AAPL').upper()
-    periodo = int(request.args.get('period', 14))
-    dias = int(request.args.get('days', 100))
+    periodo = int(request.args.get('period', 9))
+    dias = int(request.args.get('days', 30))
     
     try:
         # Buscar dados
