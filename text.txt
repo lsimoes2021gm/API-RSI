@@ -1,0 +1,6 @@
+projeto-rsi/
+│
+├── api.py              # Código principal
+├── requirements.txt    # Dependências
+├── Procfile           # Configuração Railway
+└── .gitignore
